@@ -6,11 +6,17 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="eventhandlers\CalculatePiNumberEventHandler.fs" />
     <Compile Include="LongRunningTasksWorkersModule.fs" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\LongRunningTasks.Domain\LongRunningTasks.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Chudnovsky.fs" />
+    <Folder Include="EventHandlers\" />
   </ItemGroup>
 
 </Project>
