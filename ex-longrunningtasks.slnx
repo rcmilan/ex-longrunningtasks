@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="LongRunningTasks.API/LongRunningTasks.API.csproj" />
+  <Project Path="LongRunningTasks.Application/LongRunningTasks.Application.csproj" />
+  <Project Path="LongRunningTasks.Domain/LongRunningTasks.Domain.csproj" />
+  <Project Path="LongRunningTasks.EntityFrameworkCore/LongRunningTasks.EntityFrameworkCore.csproj" />
+  <Project Path="LongRunningTasks.Workers/LongRunningTasks.Workers.fsproj" />
+</Solution>
